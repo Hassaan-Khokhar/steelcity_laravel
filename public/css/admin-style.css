@@ -1,0 +1,89 @@
+:root {
+    /* Theme Colors extracted from reference image */
+    --theme-yellow: #FCD667; 
+    --theme-bg: #FFFBE6; /* Lighter yellow/cream for body background */
+    --theme-orange: #FF6600; /* Keeping your brand orange for accents */
+    --btn-blue: #0d6efd;
+    --btn-gray: #6c757d;
+}
+
+body {
+    background-color: var(--theme-bg);
+    font-family: 'Roboto', sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+h1, h2, h3, h4, h5 {
+    font-family: 'Barlow', sans-serif;
+}
+
+/* Header & Footer Styling */
+.admin-header {
+    background-color: var(--theme-yellow);
+}
+
+.admin-footer {
+    background-color: var(--theme-yellow);
+}
+
+.navbar-brand {
+    font-size: 1.5rem;
+    color: #000;
+}
+
+.nav-link {
+    font-weight: 500;
+    font-size: 1rem;
+}
+
+.social-icons a {
+    text-decoration: none;
+    font-size: 1.1rem;
+    transition: color 0.2s;
+}
+
+.icon-circle {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(0,0,0,0.05);
+}
+
+/* Card Styling */
+.card {
+    border-radius: 8px;
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* Button Overrides */
+.btn-primary {
+    background-color: var(--btn-blue);
+    border-color: var(--btn-blue);
+    font-weight: 500;
+}
+
+.btn-secondary {
+    background-color: var(--btn-gray);
+    border-color: var(--btn-gray);
+    font-weight: 500;
+}
+
+.text-orange {
+    color: var(--theme-orange) !important;
+}
+
+/* Footer Specifics */
+.social-icons-footer a {
+    color: #000;
+    font-size: 1.2rem;
+    text-decoration: none;
+}
